@@ -1,10 +1,109 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-:root{
+:root {
   font-family: "Inter", sans-serif;
+}
+
+body {
+  @apply bg-neutral-950 text-neutral-300 antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
+
+/* Galaxy Loader Styles */
+.galaxy-container {
+  background-color: #010114;
+}
+
+.sun {
+  width: 50px;
+  height: 50px;
+  background-color: #ffd700;
+  border-radius: 50%;
+  box-shadow: 0 0 15px 5px #ff8c00, 0 0 30px 10px rgba(255, 140, 0, 0.5);
+  position: relative;
+}
+
+.planet {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+
+.planet-1 {
+  background-color: #00bcd4;
+  width: 10px;
+  height: 10px;
+}
+
+.planet-2 {
+  background-color: #ff5722;
+  width: 14px;
+  height: 14px;
+}
+
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  animation: rotate 2s linear infinite;
+}
+
+.orbit-1 {
+  width: 120px;
+  height: 120px;
+  animation-duration: 2s;
+}
+
+.orbit-2 {
+  width: 200px;
+  height: 200px;
+  animation-duration: 4s;
+}
+
+@keyframes rotate {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+
+/* Fix planet rotation to keep them upright if they had content, though here they are dots. 
+   The main orbit rotates, carrying the planet. 
+   The planet needs to be positioned on the orbit's rim. 
+*/
+.orbit .planet-holder {
+  position: absolute;
+  top: 0;
+  /* Position at the top of the orbit circle */
+  left: 50%;
+  transform: translate(-50%, -50%);
 }

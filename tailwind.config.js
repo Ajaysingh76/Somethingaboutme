@@ -5,7 +5,15 @@ export default {
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        sans: ["Inter", "sans-serif"],
+        heading: ["Outfit", "sans-serif"],
+      },
+      colors: {
+        // Custom palette if needed, otherwise we rely on Tailwind defaults
+      }
+    },
   },
   plugins: [],
 }
