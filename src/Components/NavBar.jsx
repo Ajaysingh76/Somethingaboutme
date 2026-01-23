@@ -1,19 +1,18 @@
-import logo from "../assets/Di.png"
 import { motion } from "framer-motion"
-import { FaLinkedin } from 'react-icons/fa'
-import { FaGithub } from 'react-icons/fa'
+import { FaLinkedin, FaGithub } from 'react-icons/fa'
 import { FaSquareXTwitter } from 'react-icons/fa6'
 
 const NavBar = () => {
   return (
     <nav className='mb-20 flex items-center justify-between py-6 px-8 backdrop-blur-md sticky top-0 z-50 bg-neutral-950/50 border-b border-neutral-800/50'>
       <div className="flex flex-shrink-0 items-center">
-        {/* Logo with better sizing and hover scale */}
-        <motion.img
+        {/* Text Logo instead of image */}
+        <motion.span
           initial={{ scale: 0 }} animate={{ scale: 1 }}
-          className="mx-2 w-12 hover:scale-110 transition-transform duration-300 cursor-pointer"
-          src={logo} alt="logo"
-        />
+          className="text-2xl font-bold text-white hover:scale-110 transition-transform duration-300 cursor-pointer"
+        >
+          AS
+        </motion.span>
       </div>
       <div className="flex items-center justify-center gap-6 text-2xl text-neutral-400">
         {/* Social Icons with hover glow effects */}
