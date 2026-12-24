@@ -2,14 +2,17 @@ import project1 from "../assets/projects/Calorie.jpeg";
 import project2 from "../assets/projects/sell Gaming Gear.png";
 import project3 from "../assets/projects/7m.png";
 import project4 from "../assets/projects/yoga.jpeg";
+import project5 from "../assets/projects/E-Com.jpeg";
+import project6 from "../assets/projects/Social Media.jpg";
+import project7 from "../assets/projects/Encryptic.png";
 
 export const HERO_CONTENT = "Full Stack Developer. Specialist in Flutter, React & Node.js. Building scalable, user-centric applications.";
 
-export const ABOUT_TEXT = "I build robust mobile and web apps. Skilled in Flutter, React, Spring Boot, and Node.js. Focused on performance, clean code, and delivering real value.";
+export const ABOUT_TEXT = "I develop and maintain scalable web platform features for production enterprise workflows using React, building reusable and modular frontend systems that improve maintainability, scalability, and development efficiency.";
 
-export const ABOUT_TEXT2 = "From designing fluid UIs to optimizing backend databases, I handle the full lifecycle of development. Always learning, always building.";
+export const ABOUT_TEXT2 = "I integrate backend services and REST APIs with structured state management and resilient error handling, collaborating with backend teams on API contract design and seamless frontend-backend integration.";
 
-export const ABOUT_TEXT3 = "Also a table tennis enthusiast. I bring the same speed and strategy to my code.";
+export const ABOUT_TEXT3 = "I improve application reliability and user experience by optimizing interaction flows and resolving production issues, contributing to scalable dashboard and data-driven platform functionality within a remote engineering environment.";
 
 export const EXPERIENCES = [
   {
@@ -73,21 +76,21 @@ export const PROJECTS = [
   },
   {
     "title": "Mini eCommerce",
-    "image": project1,
+    "image": project5,
     "link": "https://github.com/Ajaysingh76/mini_eCommerce_flutter",
     "description": "A lightweight eCommerce application built with Flutter.",
     "technologies": ["Flutter", "GetX"]
   },
   {
     "title": "Food Order",
-    "image": project2,
+    "image": project6,
     "link": "https://github.com/Ajaysingh76/food-order",
     "description": "Food ordering mobile app with cart and checkout features.",
     "technologies": ["Flutter", "Firebase"]
   },
   {
     "title": "Tic Tac Toe",
-    "image": project3,
+    "image": project7,
     "link": "https://github.com/Ajaysingh76/mini-tic-tac-toe",
     "description": "Classic Tic Tac Toe game with smooth animations.",
     "technologies": ["Flutter"]
